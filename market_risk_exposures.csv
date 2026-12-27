@@ -1,0 +1,6 @@
+factor_id,factor,sensitivity,daily_vol,shock_unit
+IR,Interest rate,-0.085,4.5,bp
+FX,FX,38,0.006,decimal FX return
+EQ,Equity,45,0.014,decimal return
+CO,Commodity,22,0.019,decimal return
+CS,Trading issuer spread,-0.032,6,bp

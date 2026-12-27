@@ -1,0 +1,6 @@
+factor,Credit adversity,Market loss,Operational severity,Earnings,Migration
+Credit adversity,1,0.3,0.15,-0.45,0.55
+Market loss,0.3,1,0.15,-0.25,0.3
+Operational severity,0.15,0.15,1,-0.15,0.2
+Earnings,-0.45,-0.25,-0.15,1,-0.4
+Migration,0.55,0.3,0.2,-0.4,1

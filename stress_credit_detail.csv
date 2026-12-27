@@ -1,0 +1,757 @@
+scenario,exposure_id,stressed_el,incremental_el
+Base,EX001,0,0
+Base,EX002,0,0
+Base,EX003,0,0
+Base,EX004,0,0
+Base,EX005,0,0
+Base,EX006,0,0
+Base,EX007,0,0
+Base,EX008,0,0
+Base,EX009,0.45,0
+Base,EX010,0,0
+Base,EX011,1.215,0
+Base,EX012,1.215,0
+Base,EX013,1.458,0
+Base,EX014,1.125,0
+Base,EX015,1.855,-4.4408920985e-16
+Base,EX016,5.796875,-8.881784197e-16
+Base,EX017,5.796875,-8.881784197e-16
+Base,EX018,6.95625,-8.881784197e-16
+Base,EX019,3.498,0
+Base,EX020,4.35161151634,0
+Base,EX021,33.4134490374,0
+Base,EX022,13.7947475141,0
+Base,EX023,0.577907543225,0
+Base,EX024,14.3,0
+Base,EX025,15.2426853361,0
+Base,EX026,5.18305000252,8.881784197e-16
+Base,EX027,1.45319573791,2.22044604925e-16
+Base,EX028,6.15097712992,0
+Base,EX029,0.36,0
+Base,EX030,0.45,5.55111512313e-17
+Base,EX031,0.45,5.55111512313e-17
+Base,EX032,0.54,0
+Base,EX033,0.135,0
+Base,EX034,0.16875,0
+Base,EX035,0.16875,0
+Base,EX036,0.2025,0
+Economic recession,EX001,0,0
+Economic recession,EX002,0,0
+Economic recession,EX003,0,0
+Economic recession,EX004,0,0
+Economic recession,EX005,0,0
+Economic recession,EX006,0,0
+Economic recession,EX007,0,0
+Economic recession,EX008,0,0
+Economic recession,EX009,0.495,0.045
+Economic recession,EX010,0,0
+Economic recession,EX011,2.00475,0.78975
+Economic recession,EX012,2.00475,0.78975
+Economic recession,EX013,2.4057,0.9477
+Economic recession,EX014,1.85625,0.73125
+Economic recession,EX015,3.06075,1.20575
+Economic recession,EX016,9.56484375,3.76796875
+Economic recession,EX017,9.56484375,3.76796875
+Economic recession,EX018,11.4778125,4.5215625
+Economic recession,EX019,5.7717,2.2737
+Economic recession,EX020,7.18015900196,2.82854748562
+Economic recession,EX021,55.1321909118,21.7187418743
+Economic recession,EX022,22.7613333983,8.96658588419
+Economic recession,EX023,0.953547446321,0.375639903096
+Economic recession,EX024,15.73,1.43
+Economic recession,EX025,25.1504308045,9.90774546844
+Economic recession,EX026,8.55203250415,3.36898250164
+Economic recession,EX027,2.39777296756,0.944577229644
+Economic recession,EX028,10.1491122644,3.99813513445
+Economic recession,EX029,0.396,0.036
+Economic recession,EX030,0.495,0.045
+Economic recession,EX031,0.495,0.045
+Economic recession,EX032,0.594,0.054
+Economic recession,EX033,0.1485,0.0135
+Economic recession,EX034,0.185625,0.016875
+Economic recession,EX035,0.185625,0.016875
+Economic recession,EX036,0.22275,0.02025
+Severe recession,EX001,0,0
+Severe recession,EX002,0,0
+Severe recession,EX003,0,0
+Severe recession,EX004,0,0
+Severe recession,EX005,0,0
+Severe recession,EX006,0,0
+Severe recession,EX007,0,0
+Severe recession,EX008,0,0
+Severe recession,EX009,0.585,0.135
+Severe recession,EX010,0,0
+Severe recession,EX011,3.94875,2.73375
+Severe recession,EX012,3.94875,2.73375
+Severe recession,EX013,4.7385,3.2805
+Severe recession,EX014,3.2175,2.0925
+Severe recession,EX015,5.3053,3.4503
+Severe recession,EX016,16.5790625,10.7821875
+Severe recession,EX017,16.5790625,10.7821875
+Severe recession,EX018,19.894875,12.938625
+Severe recession,EX019,11.3685,7.8705
+Severe recession,EX020,14.1427374281,9.79112591176
+Severe recession,EX021,92.3399825349,58.9265334974
+Severe recession,EX022,44.8329294209,31.0381819068
+Severe recession,EX023,1.87819951548,1.30029197226
+Severe recession,EX024,18.59,4.29
+Severe recession,EX025,41.2449132623,26.0022279262
+Severe recession,EX026,15.4973195075,10.314269505
+Severe recession,EX027,4.34505525636,2.89185951845
+Severe recession,EX028,18.3914216185,12.2404444885
+Severe recession,EX029,0.468,0.108
+Severe recession,EX030,0.585,0.135
+Severe recession,EX031,0.585,0.135
+Severe recession,EX032,0.702,0.162
+Severe recession,EX033,0.1755,0.0405
+Severe recession,EX034,0.219375,0.050625
+Severe recession,EX035,0.219375,0.050625
+Severe recession,EX036,0.26325,0.06075
+Corporate default surge,EX001,0,0
+Corporate default surge,EX002,0,0
+Corporate default surge,EX003,0,0
+Corporate default surge,EX004,0,0
+Corporate default surge,EX005,0,0
+Corporate default surge,EX006,0,0
+Corporate default surge,EX007,0,0
+Corporate default surge,EX008,0,0
+Corporate default surge,EX009,0.45,0
+Corporate default surge,EX010,0,0
+Corporate default surge,EX011,3.159,1.944
+Corporate default surge,EX012,3.159,1.944
+Corporate default surge,EX013,3.7908,2.3328
+Corporate default surge,EX014,1.125,0
+Corporate default surge,EX015,1.855,-4.4408920985e-16
+Corporate default surge,EX016,5.796875,-8.881784197e-16
+Corporate default surge,EX017,5.796875,-8.881784197e-16
+Corporate default surge,EX018,6.95625,-8.881784197e-16
+Corporate default surge,EX019,9.0948,5.5968
+Corporate default surge,EX020,11.3141899425,6.96257842614
+Corporate default surge,EX021,71.030755796,37.6173067586
+Corporate default surge,EX022,35.8663435368,22.0715960226
+Corporate default surge,EX023,1.50255961238,0.924652069159
+Corporate default surge,EX024,14.3,0
+Corporate default surge,EX025,15.2426853361,0
+Corporate default surge,EX026,5.18305000252,8.881784197e-16
+Corporate default surge,EX027,1.45319573791,2.22044604925e-16
+Corporate default surge,EX028,6.15097712992,0
+Corporate default surge,EX029,0.36,0
+Corporate default surge,EX030,0.45,5.55111512313e-17
+Corporate default surge,EX031,0.45,5.55111512313e-17
+Corporate default surge,EX032,0.54,0
+Corporate default surge,EX033,0.135,0
+Corporate default surge,EX034,0.16875,0
+Corporate default surge,EX035,0.16875,0
+Corporate default surge,EX036,0.2025,0
+Retail default surge,EX001,0,0
+Retail default surge,EX002,0,0
+Retail default surge,EX003,0,0
+Retail default surge,EX004,0,0
+Retail default surge,EX005,0,0
+Retail default surge,EX006,0,0
+Retail default surge,EX007,0,0
+Retail default surge,EX008,0,0
+Retail default surge,EX009,0.45,0
+Retail default surge,EX010,0,0
+Retail default surge,EX011,1.215,0
+Retail default surge,EX012,1.215,0
+Retail default surge,EX013,1.458,0
+Retail default surge,EX014,3.15,2.025
+Retail default surge,EX015,5.194,3.339
+Retail default surge,EX016,16.23125,10.434375
+Retail default surge,EX017,16.23125,10.434375
+Retail default surge,EX018,19.4775,12.52125
+Retail default surge,EX019,3.498,0
+Retail default surge,EX020,4.35161151634,0
+Retail default surge,EX021,33.4134490374,0
+Retail default surge,EX022,13.7947475141,0
+Retail default surge,EX023,0.577907543225,0
+Retail default surge,EX024,14.3,0
+Retail default surge,EX025,15.2426853361,0
+Retail default surge,EX026,5.18305000252,8.881784197e-16
+Retail default surge,EX027,1.45319573791,2.22044604925e-16
+Retail default surge,EX028,6.15097712992,0
+Retail default surge,EX029,0.36,0
+Retail default surge,EX030,0.45,5.55111512313e-17
+Retail default surge,EX031,0.45,5.55111512313e-17
+Retail default surge,EX032,0.54,0
+Retail default surge,EX033,0.135,0
+Retail default surge,EX034,0.16875,0
+Retail default surge,EX035,0.16875,0
+Retail default surge,EX036,0.2025,0
+SME deterioration,EX001,0,0
+SME deterioration,EX002,0,0
+SME deterioration,EX003,0,0
+SME deterioration,EX004,0,0
+SME deterioration,EX005,0,0
+SME deterioration,EX006,0,0
+SME deterioration,EX007,0,0
+SME deterioration,EX008,0,0
+SME deterioration,EX009,0.495,0.045
+SME deterioration,EX010,0,0
+SME deterioration,EX011,1.3365,0.1215
+SME deterioration,EX012,1.3365,0.1215
+SME deterioration,EX013,1.6038,0.1458
+SME deterioration,EX014,1.2375,0.1125
+SME deterioration,EX015,2.0405,0.1855
+SME deterioration,EX016,6.3765625,0.5796875
+SME deterioration,EX017,6.3765625,0.5796875
+SME deterioration,EX018,7.651875,0.695625
+SME deterioration,EX019,3.8478,0.3498
+SME deterioration,EX020,4.78677266797,0.435161151634
+SME deterioration,EX021,36.7547939412,3.34134490374
+SME deterioration,EX022,15.1742222656,1.37947475141
+SME deterioration,EX023,0.635698297547,0.0577907543225
+SME deterioration,EX024,15.73,1.43
+SME deterioration,EX025,50.300861609,35.058176273
+SME deterioration,EX026,17.1040650083,11.9210150058
+SME deterioration,EX027,4.79554593512,3.3423501972
+SME deterioration,EX028,20.2982245287,14.1472473988
+SME deterioration,EX029,0.396,0.036
+SME deterioration,EX030,0.495,0.045
+SME deterioration,EX031,0.495,0.045
+SME deterioration,EX032,0.594,0.054
+SME deterioration,EX033,0.1485,0.0135
+SME deterioration,EX034,0.185625,0.016875
+SME deterioration,EX035,0.185625,0.016875
+SME deterioration,EX036,0.22275,0.02025
+Mortgage downturn,EX001,0,0
+Mortgage downturn,EX002,0,0
+Mortgage downturn,EX003,0,0
+Mortgage downturn,EX004,0,0
+Mortgage downturn,EX005,0,0
+Mortgage downturn,EX006,0,0
+Mortgage downturn,EX007,0,0
+Mortgage downturn,EX008,0,0
+Mortgage downturn,EX009,0.585,0.135
+Mortgage downturn,EX010,0,0
+Mortgage downturn,EX011,1.5795,0.3645
+Mortgage downturn,EX012,1.5795,0.3645
+Mortgage downturn,EX013,1.8954,0.4374
+Mortgage downturn,EX014,2.925,1.8
+Mortgage downturn,EX015,4.823,2.968
+Mortgage downturn,EX016,15.071875,9.275
+Mortgage downturn,EX017,15.071875,9.275
+Mortgage downturn,EX018,18.08625,11.13
+Mortgage downturn,EX019,4.5474,1.0494
+Mortgage downturn,EX020,5.65709497124,1.3054834549
+Mortgage downturn,EX021,43.4374837487,10.0240347112
+Mortgage downturn,EX022,17.9331717684,4.13842425424
+Mortgage downturn,EX023,0.751279806192,0.173372262967
+Mortgage downturn,EX024,18.59,4.29
+Mortgage downturn,EX025,17.9325709836,2.68988564754
+Mortgage downturn,EX026,6.73796500327,1.55491500076
+Mortgage downturn,EX027,1.88915445929,0.435958721374
+Mortgage downturn,EX028,7.9962702689,1.84529313898
+Mortgage downturn,EX029,0.468,0.108
+Mortgage downturn,EX030,0.585,0.135
+Mortgage downturn,EX031,0.585,0.135
+Mortgage downturn,EX032,0.702,0.162
+Mortgage downturn,EX033,0.1755,0.0405
+Mortgage downturn,EX034,0.219375,0.050625
+Mortgage downturn,EX035,0.219375,0.050625
+Mortgage downturn,EX036,0.26325,0.06075
+Higher LGD,EX001,0,0
+Higher LGD,EX002,0,0
+Higher LGD,EX003,0,0
+Higher LGD,EX004,0,0
+Higher LGD,EX005,0,0
+Higher LGD,EX006,0,0
+Higher LGD,EX007,0,0
+Higher LGD,EX008,0,0
+Higher LGD,EX009,0.675,0.225
+Higher LGD,EX010,0,0
+Higher LGD,EX011,1.8225,0.6075
+Higher LGD,EX012,1.8225,0.6075
+Higher LGD,EX013,2.187,0.729
+Higher LGD,EX014,1.6875,0.5625
+Higher LGD,EX015,2.7825,0.9275
+Higher LGD,EX016,8.6953125,2.8984375
+Higher LGD,EX017,8.6953125,2.8984375
+Higher LGD,EX018,10.434375,3.478125
+Higher LGD,EX019,5.247,1.749
+Higher LGD,EX020,6.52741727451,2.17580575817
+Higher LGD,EX021,50.1201735561,16.7067245187
+Higher LGD,EX022,20.6921212712,6.89737375707
+Higher LGD,EX023,0.866861314837,0.288953771612
+Higher LGD,EX024,21.45,7.15
+Higher LGD,EX025,17.9325709836,2.68988564754
+Higher LGD,EX026,7.77457500378,2.59152500126
+Higher LGD,EX027,2.17979360687,0.726597868957
+Higher LGD,EX028,9.22646569488,3.07548856496
+Higher LGD,EX029,0.54,0.18
+Higher LGD,EX030,0.675,0.225
+Higher LGD,EX031,0.675,0.225
+Higher LGD,EX032,0.81,0.27
+Higher LGD,EX033,0.2025,0.0675
+Higher LGD,EX034,0.253125,0.084375
+Higher LGD,EX035,0.253125,0.084375
+Higher LGD,EX036,0.30375,0.10125
+Ratings downgrade,EX001,0,0
+Ratings downgrade,EX002,0,0
+Ratings downgrade,EX003,0,0
+Ratings downgrade,EX004,0,0
+Ratings downgrade,EX005,0,0
+Ratings downgrade,EX006,0,0
+Ratings downgrade,EX007,0,0
+Ratings downgrade,EX008,0,0
+Ratings downgrade,EX009,0.45,0
+Ratings downgrade,EX010,0,0
+Ratings downgrade,EX011,1.215,0
+Ratings downgrade,EX012,1.215,0
+Ratings downgrade,EX013,1.458,0
+Ratings downgrade,EX014,1.125,0
+Ratings downgrade,EX015,1.855,-4.4408920985e-16
+Ratings downgrade,EX016,5.796875,-8.881784197e-16
+Ratings downgrade,EX017,5.796875,-8.881784197e-16
+Ratings downgrade,EX018,6.95625,-8.881784197e-16
+Ratings downgrade,EX019,3.498,0
+Ratings downgrade,EX020,4.35161151634,0
+Ratings downgrade,EX021,33.4134490374,0
+Ratings downgrade,EX022,13.7947475141,0
+Ratings downgrade,EX023,0.577907543225,0
+Ratings downgrade,EX024,14.3,0
+Ratings downgrade,EX025,15.2426853361,0
+Ratings downgrade,EX026,5.18305000252,8.881784197e-16
+Ratings downgrade,EX027,1.45319573791,2.22044604925e-16
+Ratings downgrade,EX028,6.15097712992,0
+Ratings downgrade,EX029,0.36,0
+Ratings downgrade,EX030,0.45,5.55111512313e-17
+Ratings downgrade,EX031,0.45,5.55111512313e-17
+Ratings downgrade,EX032,0.54,0
+Ratings downgrade,EX033,0.135,0
+Ratings downgrade,EX034,0.16875,0
+Ratings downgrade,EX035,0.16875,0
+Ratings downgrade,EX036,0.2025,0
+Risk weight inflation,EX001,0,0
+Risk weight inflation,EX002,0,0
+Risk weight inflation,EX003,0,0
+Risk weight inflation,EX004,0,0
+Risk weight inflation,EX005,0,0
+Risk weight inflation,EX006,0,0
+Risk weight inflation,EX007,0,0
+Risk weight inflation,EX008,0,0
+Risk weight inflation,EX009,0.45,0
+Risk weight inflation,EX010,0,0
+Risk weight inflation,EX011,1.215,0
+Risk weight inflation,EX012,1.215,0
+Risk weight inflation,EX013,1.458,0
+Risk weight inflation,EX014,1.125,0
+Risk weight inflation,EX015,1.855,-4.4408920985e-16
+Risk weight inflation,EX016,5.796875,-8.881784197e-16
+Risk weight inflation,EX017,5.796875,-8.881784197e-16
+Risk weight inflation,EX018,6.95625,-8.881784197e-16
+Risk weight inflation,EX019,3.498,0
+Risk weight inflation,EX020,4.35161151634,0
+Risk weight inflation,EX021,33.4134490374,0
+Risk weight inflation,EX022,13.7947475141,0
+Risk weight inflation,EX023,0.577907543225,0
+Risk weight inflation,EX024,14.3,0
+Risk weight inflation,EX025,15.2426853361,0
+Risk weight inflation,EX026,5.18305000252,8.881784197e-16
+Risk weight inflation,EX027,1.45319573791,2.22044604925e-16
+Risk weight inflation,EX028,6.15097712992,0
+Risk weight inflation,EX029,0.36,0
+Risk weight inflation,EX030,0.45,5.55111512313e-17
+Risk weight inflation,EX031,0.45,5.55111512313e-17
+Risk weight inflation,EX032,0.54,0
+Risk weight inflation,EX033,0.135,0
+Risk weight inflation,EX034,0.16875,0
+Risk weight inflation,EX035,0.16875,0
+Risk weight inflation,EX036,0.2025,0
+Rates up,EX001,0,0
+Rates up,EX002,0,0
+Rates up,EX003,0,0
+Rates up,EX004,0,0
+Rates up,EX005,0,0
+Rates up,EX006,0,0
+Rates up,EX007,0,0
+Rates up,EX008,0,0
+Rates up,EX009,0.45,0
+Rates up,EX010,0,0
+Rates up,EX011,1.215,0
+Rates up,EX012,1.215,0
+Rates up,EX013,1.458,0
+Rates up,EX014,1.125,0
+Rates up,EX015,1.855,-4.4408920985e-16
+Rates up,EX016,5.796875,-8.881784197e-16
+Rates up,EX017,5.796875,-8.881784197e-16
+Rates up,EX018,6.95625,-8.881784197e-16
+Rates up,EX019,3.498,0
+Rates up,EX020,4.35161151634,0
+Rates up,EX021,33.4134490374,0
+Rates up,EX022,13.7947475141,0
+Rates up,EX023,0.577907543225,0
+Rates up,EX024,14.3,0
+Rates up,EX025,15.2426853361,0
+Rates up,EX026,5.18305000252,8.881784197e-16
+Rates up,EX027,1.45319573791,2.22044604925e-16
+Rates up,EX028,6.15097712992,0
+Rates up,EX029,0.36,0
+Rates up,EX030,0.45,5.55111512313e-17
+Rates up,EX031,0.45,5.55111512313e-17
+Rates up,EX032,0.54,0
+Rates up,EX033,0.135,0
+Rates up,EX034,0.16875,0
+Rates up,EX035,0.16875,0
+Rates up,EX036,0.2025,0
+Rates down,EX001,0,0
+Rates down,EX002,0,0
+Rates down,EX003,0,0
+Rates down,EX004,0,0
+Rates down,EX005,0,0
+Rates down,EX006,0,0
+Rates down,EX007,0,0
+Rates down,EX008,0,0
+Rates down,EX009,0.45,0
+Rates down,EX010,0,0
+Rates down,EX011,1.215,0
+Rates down,EX012,1.215,0
+Rates down,EX013,1.458,0
+Rates down,EX014,1.125,0
+Rates down,EX015,1.855,-4.4408920985e-16
+Rates down,EX016,5.796875,-8.881784197e-16
+Rates down,EX017,5.796875,-8.881784197e-16
+Rates down,EX018,6.95625,-8.881784197e-16
+Rates down,EX019,3.498,0
+Rates down,EX020,4.35161151634,0
+Rates down,EX021,33.4134490374,0
+Rates down,EX022,13.7947475141,0
+Rates down,EX023,0.577907543225,0
+Rates down,EX024,14.3,0
+Rates down,EX025,15.2426853361,0
+Rates down,EX026,5.18305000252,8.881784197e-16
+Rates down,EX027,1.45319573791,2.22044604925e-16
+Rates down,EX028,6.15097712992,0
+Rates down,EX029,0.36,0
+Rates down,EX030,0.45,5.55111512313e-17
+Rates down,EX031,0.45,5.55111512313e-17
+Rates down,EX032,0.54,0
+Rates down,EX033,0.135,0
+Rates down,EX034,0.16875,0
+Rates down,EX035,0.16875,0
+Rates down,EX036,0.2025,0
+Equity crash,EX001,0,0
+Equity crash,EX002,0,0
+Equity crash,EX003,0,0
+Equity crash,EX004,0,0
+Equity crash,EX005,0,0
+Equity crash,EX006,0,0
+Equity crash,EX007,0,0
+Equity crash,EX008,0,0
+Equity crash,EX009,0.45,0
+Equity crash,EX010,0,0
+Equity crash,EX011,1.215,0
+Equity crash,EX012,1.215,0
+Equity crash,EX013,1.458,0
+Equity crash,EX014,1.125,0
+Equity crash,EX015,1.855,-4.4408920985e-16
+Equity crash,EX016,5.796875,-8.881784197e-16
+Equity crash,EX017,5.796875,-8.881784197e-16
+Equity crash,EX018,6.95625,-8.881784197e-16
+Equity crash,EX019,3.498,0
+Equity crash,EX020,4.35161151634,0
+Equity crash,EX021,33.4134490374,0
+Equity crash,EX022,13.7947475141,0
+Equity crash,EX023,0.577907543225,0
+Equity crash,EX024,14.3,0
+Equity crash,EX025,15.2426853361,0
+Equity crash,EX026,5.18305000252,8.881784197e-16
+Equity crash,EX027,1.45319573791,2.22044604925e-16
+Equity crash,EX028,6.15097712992,0
+Equity crash,EX029,0.36,0
+Equity crash,EX030,0.45,5.55111512313e-17
+Equity crash,EX031,0.45,5.55111512313e-17
+Equity crash,EX032,0.54,0
+Equity crash,EX033,0.135,0
+Equity crash,EX034,0.16875,0
+Equity crash,EX035,0.16875,0
+Equity crash,EX036,0.2025,0
+Currency depreciation,EX001,0,0
+Currency depreciation,EX002,0,0
+Currency depreciation,EX003,0,0
+Currency depreciation,EX004,0,0
+Currency depreciation,EX005,0,0
+Currency depreciation,EX006,0,0
+Currency depreciation,EX007,0,0
+Currency depreciation,EX008,0,0
+Currency depreciation,EX009,0.45,0
+Currency depreciation,EX010,0,0
+Currency depreciation,EX011,1.215,0
+Currency depreciation,EX012,1.215,0
+Currency depreciation,EX013,1.458,0
+Currency depreciation,EX014,1.125,0
+Currency depreciation,EX015,1.855,-4.4408920985e-16
+Currency depreciation,EX016,5.796875,-8.881784197e-16
+Currency depreciation,EX017,5.796875,-8.881784197e-16
+Currency depreciation,EX018,6.95625,-8.881784197e-16
+Currency depreciation,EX019,3.498,0
+Currency depreciation,EX020,4.35161151634,0
+Currency depreciation,EX021,33.4134490374,0
+Currency depreciation,EX022,13.7947475141,0
+Currency depreciation,EX023,0.577907543225,0
+Currency depreciation,EX024,14.3,0
+Currency depreciation,EX025,15.2426853361,0
+Currency depreciation,EX026,5.18305000252,8.881784197e-16
+Currency depreciation,EX027,1.45319573791,2.22044604925e-16
+Currency depreciation,EX028,6.15097712992,0
+Currency depreciation,EX029,0.36,0
+Currency depreciation,EX030,0.45,5.55111512313e-17
+Currency depreciation,EX031,0.45,5.55111512313e-17
+Currency depreciation,EX032,0.54,0
+Currency depreciation,EX033,0.135,0
+Currency depreciation,EX034,0.16875,0
+Currency depreciation,EX035,0.16875,0
+Currency depreciation,EX036,0.2025,0
+Operational event,EX001,0,0
+Operational event,EX002,0,0
+Operational event,EX003,0,0
+Operational event,EX004,0,0
+Operational event,EX005,0,0
+Operational event,EX006,0,0
+Operational event,EX007,0,0
+Operational event,EX008,0,0
+Operational event,EX009,0.45,0
+Operational event,EX010,0,0
+Operational event,EX011,1.215,0
+Operational event,EX012,1.215,0
+Operational event,EX013,1.458,0
+Operational event,EX014,1.125,0
+Operational event,EX015,1.855,-4.4408920985e-16
+Operational event,EX016,5.796875,-8.881784197e-16
+Operational event,EX017,5.796875,-8.881784197e-16
+Operational event,EX018,6.95625,-8.881784197e-16
+Operational event,EX019,3.498,0
+Operational event,EX020,4.35161151634,0
+Operational event,EX021,33.4134490374,0
+Operational event,EX022,13.7947475141,0
+Operational event,EX023,0.577907543225,0
+Operational event,EX024,14.3,0
+Operational event,EX025,15.2426853361,0
+Operational event,EX026,5.18305000252,8.881784197e-16
+Operational event,EX027,1.45319573791,2.22044604925e-16
+Operational event,EX028,6.15097712992,0
+Operational event,EX029,0.36,0
+Operational event,EX030,0.45,5.55111512313e-17
+Operational event,EX031,0.45,5.55111512313e-17
+Operational event,EX032,0.54,0
+Operational event,EX033,0.135,0
+Operational event,EX034,0.16875,0
+Operational event,EX035,0.16875,0
+Operational event,EX036,0.2025,0
+Securitisation impairment,EX001,0,0
+Securitisation impairment,EX002,0,0
+Securitisation impairment,EX003,0,0
+Securitisation impairment,EX004,0,0
+Securitisation impairment,EX005,0,0
+Securitisation impairment,EX006,0,0
+Securitisation impairment,EX007,0,0
+Securitisation impairment,EX008,0,0
+Securitisation impairment,EX009,0.45,0
+Securitisation impairment,EX010,0,0
+Securitisation impairment,EX011,1.215,0
+Securitisation impairment,EX012,1.215,0
+Securitisation impairment,EX013,1.458,0
+Securitisation impairment,EX014,1.125,0
+Securitisation impairment,EX015,1.855,-4.4408920985e-16
+Securitisation impairment,EX016,5.796875,-8.881784197e-16
+Securitisation impairment,EX017,5.796875,-8.881784197e-16
+Securitisation impairment,EX018,6.95625,-8.881784197e-16
+Securitisation impairment,EX019,3.498,0
+Securitisation impairment,EX020,4.35161151634,0
+Securitisation impairment,EX021,33.4134490374,0
+Securitisation impairment,EX022,13.7947475141,0
+Securitisation impairment,EX023,0.577907543225,0
+Securitisation impairment,EX024,14.3,0
+Securitisation impairment,EX025,15.2426853361,0
+Securitisation impairment,EX026,5.18305000252,8.881784197e-16
+Securitisation impairment,EX027,1.45319573791,2.22044604925e-16
+Securitisation impairment,EX028,6.15097712992,0
+Securitisation impairment,EX029,0.36,0
+Securitisation impairment,EX030,0.45,5.55111512313e-17
+Securitisation impairment,EX031,0.45,5.55111512313e-17
+Securitisation impairment,EX032,0.54,0
+Securitisation impairment,EX033,0.135,0
+Securitisation impairment,EX034,0.16875,0
+Securitisation impairment,EX035,0.16875,0
+Securitisation impairment,EX036,0.2025,0
+Funding stress,EX001,0,0
+Funding stress,EX002,0,0
+Funding stress,EX003,0,0
+Funding stress,EX004,0,0
+Funding stress,EX005,0,0
+Funding stress,EX006,0,0
+Funding stress,EX007,0,0
+Funding stress,EX008,0,0
+Funding stress,EX009,0.45,0
+Funding stress,EX010,0,0
+Funding stress,EX011,1.215,0
+Funding stress,EX012,1.215,0
+Funding stress,EX013,1.458,0
+Funding stress,EX014,1.125,0
+Funding stress,EX015,1.855,-4.4408920985e-16
+Funding stress,EX016,5.796875,-8.881784197e-16
+Funding stress,EX017,5.796875,-8.881784197e-16
+Funding stress,EX018,6.95625,-8.881784197e-16
+Funding stress,EX019,3.498,0
+Funding stress,EX020,4.35161151634,0
+Funding stress,EX021,33.4134490374,0
+Funding stress,EX022,13.7947475141,0
+Funding stress,EX023,0.577907543225,0
+Funding stress,EX024,14.3,0
+Funding stress,EX025,15.2426853361,0
+Funding stress,EX026,5.18305000252,8.881784197e-16
+Funding stress,EX027,1.45319573791,2.22044604925e-16
+Funding stress,EX028,6.15097712992,0
+Funding stress,EX029,0.36,0
+Funding stress,EX030,0.45,5.55111512313e-17
+Funding stress,EX031,0.45,5.55111512313e-17
+Funding stress,EX032,0.54,0
+Funding stress,EX033,0.135,0
+Funding stress,EX034,0.16875,0
+Funding stress,EX035,0.16875,0
+Funding stress,EX036,0.2025,0
+Profitability decline,EX001,0,0
+Profitability decline,EX002,0,0
+Profitability decline,EX003,0,0
+Profitability decline,EX004,0,0
+Profitability decline,EX005,0,0
+Profitability decline,EX006,0,0
+Profitability decline,EX007,0,0
+Profitability decline,EX008,0,0
+Profitability decline,EX009,0.45,0
+Profitability decline,EX010,0,0
+Profitability decline,EX011,1.215,0
+Profitability decline,EX012,1.215,0
+Profitability decline,EX013,1.458,0
+Profitability decline,EX014,1.125,0
+Profitability decline,EX015,1.855,-4.4408920985e-16
+Profitability decline,EX016,5.796875,-8.881784197e-16
+Profitability decline,EX017,5.796875,-8.881784197e-16
+Profitability decline,EX018,6.95625,-8.881784197e-16
+Profitability decline,EX019,3.498,0
+Profitability decline,EX020,4.35161151634,0
+Profitability decline,EX021,33.4134490374,0
+Profitability decline,EX022,13.7947475141,0
+Profitability decline,EX023,0.577907543225,0
+Profitability decline,EX024,14.3,0
+Profitability decline,EX025,15.2426853361,0
+Profitability decline,EX026,5.18305000252,8.881784197e-16
+Profitability decline,EX027,1.45319573791,2.22044604925e-16
+Profitability decline,EX028,6.15097712992,0
+Profitability decline,EX029,0.36,0
+Profitability decline,EX030,0.45,5.55111512313e-17
+Profitability decline,EX031,0.45,5.55111512313e-17
+Profitability decline,EX032,0.54,0
+Profitability decline,EX033,0.135,0
+Profitability decline,EX034,0.16875,0
+Profitability decline,EX035,0.16875,0
+Profitability decline,EX036,0.2025,0
+Excess dividends,EX001,0,0
+Excess dividends,EX002,0,0
+Excess dividends,EX003,0,0
+Excess dividends,EX004,0,0
+Excess dividends,EX005,0,0
+Excess dividends,EX006,0,0
+Excess dividends,EX007,0,0
+Excess dividends,EX008,0,0
+Excess dividends,EX009,0.45,0
+Excess dividends,EX010,0,0
+Excess dividends,EX011,1.215,0
+Excess dividends,EX012,1.215,0
+Excess dividends,EX013,1.458,0
+Excess dividends,EX014,1.125,0
+Excess dividends,EX015,1.855,-4.4408920985e-16
+Excess dividends,EX016,5.796875,-8.881784197e-16
+Excess dividends,EX017,5.796875,-8.881784197e-16
+Excess dividends,EX018,6.95625,-8.881784197e-16
+Excess dividends,EX019,3.498,0
+Excess dividends,EX020,4.35161151634,0
+Excess dividends,EX021,33.4134490374,0
+Excess dividends,EX022,13.7947475141,0
+Excess dividends,EX023,0.577907543225,0
+Excess dividends,EX024,14.3,0
+Excess dividends,EX025,15.2426853361,0
+Excess dividends,EX026,5.18305000252,8.881784197e-16
+Excess dividends,EX027,1.45319573791,2.22044604925e-16
+Excess dividends,EX028,6.15097712992,0
+Excess dividends,EX029,0.36,0
+Excess dividends,EX030,0.45,5.55111512313e-17
+Excess dividends,EX031,0.45,5.55111512313e-17
+Excess dividends,EX032,0.54,0
+Excess dividends,EX033,0.135,0
+Excess dividends,EX034,0.16875,0
+Excess dividends,EX035,0.16875,0
+Excess dividends,EX036,0.2025,0
+Capital redemption,EX001,0,0
+Capital redemption,EX002,0,0
+Capital redemption,EX003,0,0
+Capital redemption,EX004,0,0
+Capital redemption,EX005,0,0
+Capital redemption,EX006,0,0
+Capital redemption,EX007,0,0
+Capital redemption,EX008,0,0
+Capital redemption,EX009,0.45,0
+Capital redemption,EX010,0,0
+Capital redemption,EX011,1.215,0
+Capital redemption,EX012,1.215,0
+Capital redemption,EX013,1.458,0
+Capital redemption,EX014,1.125,0
+Capital redemption,EX015,1.855,-4.4408920985e-16
+Capital redemption,EX016,5.796875,-8.881784197e-16
+Capital redemption,EX017,5.796875,-8.881784197e-16
+Capital redemption,EX018,6.95625,-8.881784197e-16
+Capital redemption,EX019,3.498,0
+Capital redemption,EX020,4.35161151634,0
+Capital redemption,EX021,33.4134490374,0
+Capital redemption,EX022,13.7947475141,0
+Capital redemption,EX023,0.577907543225,0
+Capital redemption,EX024,14.3,0
+Capital redemption,EX025,15.2426853361,0
+Capital redemption,EX026,5.18305000252,8.881784197e-16
+Capital redemption,EX027,1.45319573791,2.22044604925e-16
+Capital redemption,EX028,6.15097712992,0
+Capital redemption,EX029,0.36,0
+Capital redemption,EX030,0.45,5.55111512313e-17
+Capital redemption,EX031,0.45,5.55111512313e-17
+Capital redemption,EX032,0.54,0
+Capital redemption,EX033,0.135,0
+Capital redemption,EX034,0.16875,0
+Capital redemption,EX035,0.16875,0
+Capital redemption,EX036,0.2025,0
+Combined adverse,EX001,0,0
+Combined adverse,EX002,0,0
+Combined adverse,EX003,0,0
+Combined adverse,EX004,0,0
+Combined adverse,EX005,0,0
+Combined adverse,EX006,0,0
+Combined adverse,EX007,0,0
+Combined adverse,EX008,0,0
+Combined adverse,EX009,0.675,0.225
+Combined adverse,EX010,0,0
+Combined adverse,EX011,5.103,3.888
+Combined adverse,EX012,5.103,3.888
+Combined adverse,EX013,6.1236,4.6656
+Combined adverse,EX014,4.21875,3.09375
+Combined adverse,EX015,6.95625,5.10125
+Combined adverse,EX016,21.73828125,15.94140625
+Combined adverse,EX017,21.73828125,15.94140625
+Combined adverse,EX018,26.0859375,19.1296875
+Combined adverse,EX019,14.6916,11.1936
+Combined adverse,EX020,18.2767683686,13.9251568523
+Combined adverse,EX021,106.546133694,73.1326846566
+Combined adverse,EX022,57.9379395594,44.1431920452
+Combined adverse,EX023,2.42721168154,1.84930413832
+Combined adverse,EX024,21.45,7.15
+Combined adverse,EX025,53.7977129508,38.5550276148
+Combined adverse,EX026,23.3237250113,18.1406750088
+Combined adverse,EX027,6.53938082061,5.0861850827
+Combined adverse,EX028,27.6793970846,21.5284199547
+Combined adverse,EX029,0.54,0.18
+Combined adverse,EX030,0.675,0.225
+Combined adverse,EX031,0.675,0.225
+Combined adverse,EX032,0.81,0.27
+Combined adverse,EX033,0.2025,0.0675
+Combined adverse,EX034,0.253125,0.084375
+Combined adverse,EX035,0.253125,0.084375
+Combined adverse,EX036,0.30375,0.10125

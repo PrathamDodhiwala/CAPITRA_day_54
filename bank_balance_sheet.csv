@@ -1,0 +1,19 @@
+side,category,balance_inr_m
+A,Cash and central bank,670
+A,Government securities,2000
+A,Corporate bonds,600
+A,Retail loans,2500
+A,Corporate loans,2200
+A,SME loans,1100
+A,Interbank placements,800
+A,Derivative assets,100
+L,Current accounts,1500
+L,Savings accounts,2100
+L,Fixed deposits,3000
+L,Wholesale funding,950
+L,Interbank borrowings,600
+L,Bonds issued,850
+L,Derivative liabilities,100
+E,Shareholders equity,900
+A,Goodwill,20
+A,DTA future profitability,10

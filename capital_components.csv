@@ -1,0 +1,8 @@
+component,tier,gross_inr_m,deduction_inr_m,origin
+Common shares,CET1,600,0,accounting equity
+Retained earnings,CET1,250,0,accounting equity
+Disclosed reserves,CET1,50,0,accounting equity
+Goodwill,CET1,0,20,asset deduction
+DTA future profitability,CET1,0,10,full hypothetical deduction
+AT1 instrument,AT1,100,0,existing issued bonds; assumed eligible perpetual debt
+Tier 2 instrument,T2,150,0,existing issued bonds; fully eligible at t0

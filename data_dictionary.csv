@@ -1,0 +1,273 @@
+file,field,dtype,unit,missing_policy,provenance
+assumptions.csv,parameter,object,as named,required,synthetic or calculated from synthetic
+assumptions.csv,value,float64,as named,required,synthetic or calculated from synthetic
+bank_balance_sheet.csv,side,object,as named,required,synthetic or calculated from synthetic
+bank_balance_sheet.csv,category,object,as named,required,synthetic or calculated from synthetic
+bank_balance_sheet.csv,balance_inr_m,int64,INR million,required,synthetic or calculated from synthetic
+business_indicator_inputs.csv,year,int64,as named,required,synthetic or calculated from synthetic
+business_indicator_inputs.csv,net_interest,float64,as named,required,synthetic or calculated from synthetic
+business_indicator_inputs.csv,dividend_income,int64,as named,required,synthetic or calculated from synthetic
+business_indicator_inputs.csv,fee_income,int64,as named,required,synthetic or calculated from synthetic
+business_indicator_inputs.csv,fee_expense,int64,as named,required,synthetic or calculated from synthetic
+business_indicator_inputs.csv,other_income,int64,as named,required,synthetic or calculated from synthetic
+business_indicator_inputs.csv,other_expense,int64,as named,required,synthetic or calculated from synthetic
+business_indicator_inputs.csv,financial_component,int64,as named,required,synthetic or calculated from synthetic
+capital_components.csv,component,object,as named,required,synthetic or calculated from synthetic
+capital_components.csv,tier,object,as named,required,synthetic or calculated from synthetic
+capital_components.csv,gross_inr_m,int64,INR million,required,synthetic or calculated from synthetic
+capital_components.csv,deduction_inr_m,int64,INR million,required,synthetic or calculated from synthetic
+capital_components.csv,origin,object,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,case,object,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,year,int64,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,assets,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,loans,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,opening_equity,float64,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,preimpairment_profit,float64,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,impairment,float64,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,pbt,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,tax,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,net_profit,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,dividend,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,retained,float64,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,opening_retained_earnings,float64,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,closing_retained_earnings,float64,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,common_issue,int64,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,at1_issue,int64,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,t2_redeem,int64,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,closing_equity,float64,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,opening_cet1,float64,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,cet1,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,at1,int64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,tier2,int64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,tier1,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,total_capital,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,credit_rwa,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,market_rwa,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,operational_rwa,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,total_rwa,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,cet1_ratio,float64,decimal,required,synthetic or calculated from synthetic
+capital_projections.csv,tier1_ratio,float64,decimal,required,synthetic or calculated from synthetic
+capital_projections.csv,total_ratio,float64,decimal,required,synthetic or calculated from synthetic
+capital_projections.csv,rwa_density,float64,as named,required,synthetic or calculated from synthetic
+capital_projections.csv,leverage_ratio,float64,decimal,required,synthetic or calculated from synthetic
+capital_projections.csv,headroom,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,shortfall,float64,INR million,required,synthetic or calculated from synthetic
+capital_projections.csv,absorption_capacity,float64,as named,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,exposure_id,object,as named,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,position_id,object,as named,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,source_category,object,as named,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,risk_class,object,as named,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,rating,object,as named,blank = unavailable/not applicable; never impute 0,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,drawn_inr_m,int64,INR million,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,undrawn_inr_m,float64,INR million,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,ccf,float64,decimal,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,pfe_inr_m,float64,INR million,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,collateral_inr_m,float64,INR million,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,haircut,float64,decimal,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,guarantee_inr_m,int64,INR million,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,guarantor_rw,float64,as named,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,pd,float64,decimal,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,lgd,float64,decimal,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,maturity_y,int64,as named,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,defaulted,int64,as named,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,trading_flag,int64,as named,required,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,source_loan_id,object,as named,blank = unavailable/not applicable; never impute 0,synthetic or calculated from synthetic
+credit_exposure_inventory.csv,securitisation_link,object,as named,blank = unavailable/not applicable; never impute 0,synthetic or calculated from synthetic
+credit_risk_rwa.csv,exposure_id,object,as named,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,position_id,object,as named,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,source_category,object,as named,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,risk_class,object,as named,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,rating,object,as named,blank = unavailable/not applicable; never impute 0,synthetic or calculated from synthetic
+credit_risk_rwa.csv,drawn_inr_m,int64,INR million,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,undrawn_inr_m,float64,INR million,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,ccf,float64,decimal,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,pfe_inr_m,float64,INR million,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,collateral_inr_m,float64,INR million,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,haircut,float64,decimal,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,guarantee_inr_m,int64,INR million,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,guarantor_rw,float64,as named,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,pd,float64,decimal,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,lgd,float64,decimal,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,maturity_y,int64,as named,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,defaulted,int64,as named,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,trading_flag,int64,as named,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,source_loan_id,object,as named,blank = unavailable/not applicable; never impute 0,synthetic or calculated from synthetic
+credit_risk_rwa.csv,securitisation_link,object,as named,blank = unavailable/not applicable; never impute 0,synthetic or calculated from synthetic
+credit_risk_rwa.csv,converted_commitment,float64,as named,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,ead,float64,INR million,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,eligible_collateral,float64,as named,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,guarantee_used,int64,as named,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,unsecured_ead,float64,as named,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,risk_weight,float64,decimal,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,credit_rwa,float64,INR million,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,el,float64,INR million,required,synthetic or calculated from synthetic
+credit_risk_rwa.csv,irb_rwa,float64,as named,blank = unavailable/not applicable; never impute 0,synthetic or calculated from synthetic
+credit_risk_rwa.csv,irb_k,float64,as named,blank = unavailable/not applicable; never impute 0,synthetic or calculated from synthetic
+data_dictionary.csv,file,object,as named,required,synthetic or calculated from synthetic
+data_dictionary.csv,field,object,as named,required,synthetic or calculated from synthetic
+data_dictionary.csv,dtype,object,as named,required,synthetic or calculated from synthetic
+data_dictionary.csv,unit,object,as named,required,synthetic or calculated from synthetic
+data_dictionary.csv,missing_policy,object,as named,required,synthetic or calculated from synthetic
+data_dictionary.csv,provenance,object,as named,required,synthetic or calculated from synthetic
+expected_calculation_results.csv,metric,object,as named,required,synthetic or calculated from synthetic
+expected_calculation_results.csv,value,float64,as named,required,synthetic or calculated from synthetic
+expected_market_risk_results.csv,daily_sd,float64,as named,required,synthetic or calculated from synthetic
+expected_market_risk_results.csv,var_99_10d,float64,as named,required,synthetic or calculated from synthetic
+expected_market_risk_results.csv,es_975_10d,float64,as named,required,synthetic or calculated from synthetic
+expected_market_risk_results.csv,capital_charge,float64,as named,required,synthetic or calculated from synthetic
+expected_market_risk_results.csv,market_rwa,float64,INR million,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,action,object,as named,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,oneoff_cost,int64,as named,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,cet1,int64,INR million,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,at1,int64,INR million,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,tier2,int64,INR million,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,tier1,int64,INR million,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,total_capital,int64,INR million,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,credit_rwa,float64,INR million,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,market_rwa,float64,INR million,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,operational_rwa,float64,INR million,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,total_rwa,float64,INR million,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,cet1_ratio,float64,decimal,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,tier1_ratio,float64,decimal,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,total_ratio,float64,decimal,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,rwa_density,float64,as named,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,leverage_ratio,float64,decimal,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,headroom,float64,INR million,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,shortfall,int64,INR million,required,synthetic or calculated from synthetic
+expected_optimisation_results.csv,absorption_capacity,float64,as named,required,synthetic or calculated from synthetic
+expected_stress_results.csv,scenario,object,as named,required,synthetic or calculated from synthetic
+expected_stress_results.csv,incremental_credit_loss,float64,as named,required,synthetic or calculated from synthetic
+expected_stress_results.csv,rate_loss,float64,as named,required,synthetic or calculated from synthetic
+expected_stress_results.csv,total_cet1_loss,float64,as named,required,synthetic or calculated from synthetic
+expected_stress_results.csv,cet1,float64,INR million,required,synthetic or calculated from synthetic
+expected_stress_results.csv,at1,int64,INR million,required,synthetic or calculated from synthetic
+expected_stress_results.csv,tier2,int64,INR million,required,synthetic or calculated from synthetic
+expected_stress_results.csv,tier1,float64,INR million,required,synthetic or calculated from synthetic
+expected_stress_results.csv,total_capital,float64,INR million,required,synthetic or calculated from synthetic
+expected_stress_results.csv,credit_rwa,float64,INR million,required,synthetic or calculated from synthetic
+expected_stress_results.csv,market_rwa,float64,INR million,required,synthetic or calculated from synthetic
+expected_stress_results.csv,operational_rwa,float64,INR million,required,synthetic or calculated from synthetic
+expected_stress_results.csv,total_rwa,float64,INR million,required,synthetic or calculated from synthetic
+expected_stress_results.csv,cet1_ratio,float64,decimal,required,synthetic or calculated from synthetic
+expected_stress_results.csv,tier1_ratio,float64,decimal,required,synthetic or calculated from synthetic
+expected_stress_results.csv,total_ratio,float64,decimal,required,synthetic or calculated from synthetic
+expected_stress_results.csv,rwa_density,float64,as named,required,synthetic or calculated from synthetic
+expected_stress_results.csv,leverage_ratio,float64,decimal,required,synthetic or calculated from synthetic
+expected_stress_results.csv,headroom,float64,INR million,required,synthetic or calculated from synthetic
+expected_stress_results.csv,shortfall,float64,INR million,required,synthetic or calculated from synthetic
+expected_stress_results.csv,absorption_capacity,float64,as named,required,synthetic or calculated from synthetic
+market_correlation.csv,factor_id,object,as named,required,synthetic or calculated from synthetic
+market_correlation.csv,IR,float64,as named,required,synthetic or calculated from synthetic
+market_correlation.csv,FX,float64,as named,required,synthetic or calculated from synthetic
+market_correlation.csv,EQ,float64,as named,required,synthetic or calculated from synthetic
+market_correlation.csv,CO,float64,as named,required,synthetic or calculated from synthetic
+market_correlation.csv,CS,float64,as named,required,synthetic or calculated from synthetic
+market_risk_exposures.csv,factor_id,object,as named,required,synthetic or calculated from synthetic
+market_risk_exposures.csv,factor,object,as named,required,synthetic or calculated from synthetic
+market_risk_exposures.csv,sensitivity,float64,as named,required,synthetic or calculated from synthetic
+market_risk_exposures.csv,daily_vol,float64,as named,required,synthetic or calculated from synthetic
+market_risk_exposures.csv,shock_unit,object,as named,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,path_id,int64,as named,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,credit_factor,float64,as named,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,market_factor,float64,as named,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,op_factor,float64,as named,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,earnings_factor,float64,as named,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,migration_factor,float64,decimal,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,credit_loss,float64,INR million,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,market_loss,float64,INR million,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,op_loss,float64,INR million,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,preimpairment_earnings,float64,as named,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,pbt,float64,INR million,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,tax,float64,INR million,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,net_profit,float64,INR million,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,cet1,float64,INR million,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,credit_rwa,float64,INR million,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,market_rwa,float64,INR million,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,op_rwa,float64,as named,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,total_rwa,float64,INR million,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,cet1_ratio,float64,decimal,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,tier1_ratio,float64,decimal,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,total_ratio,float64,decimal,required,synthetic or calculated from synthetic
+monte_carlo_outputs.csv,shortfall,float64,INR million,required,synthetic or calculated from synthetic
+operational_loss_events.csv,event_id,object,as named,required,synthetic or calculated from synthetic
+operational_loss_events.csv,year,int64,as named,required,synthetic or calculated from synthetic
+operational_loss_events.csv,event_type,object,as named,required,synthetic or calculated from synthetic
+operational_loss_events.csv,gross_loss,float64,as named,required,synthetic or calculated from synthetic
+operational_loss_events.csv,recovery,float64,as named,required,synthetic or calculated from synthetic
+operational_loss_events.csv,net_loss,float64,as named,required,synthetic or calculated from synthetic
+operational_loss_years.csv,year,int64,as named,required,synthetic or calculated from synthetic
+operational_loss_years.csv,event_count,int64,as named,required,synthetic or calculated from synthetic
+operational_loss_years.csv,net_loss,float64,as named,required,synthetic or calculated from synthetic
+operational_risk_rwa.csv,bi,float64,as named,required,synthetic or calculated from synthetic
+operational_risk_rwa.csv,bic,float64,as named,required,synthetic or calculated from synthetic
+operational_risk_rwa.csv,lc,float64,as named,required,synthetic or calculated from synthetic
+operational_risk_rwa.csv,illustrative_ilm,float64,as named,required,synthetic or calculated from synthetic
+operational_risk_rwa.csv,applied_ilm,int64,as named,required,synthetic or calculated from synthetic
+operational_risk_rwa.csv,capital_charge,float64,as named,required,synthetic or calculated from synthetic
+operational_risk_rwa.csv,rwa,float64,as named,required,synthetic or calculated from synthetic
+optimisation_inputs.csv,action,object,as named,required,synthetic or calculated from synthetic
+optimisation_inputs.csv,cet1_add,int64,as named,required,synthetic or calculated from synthetic
+optimisation_inputs.csv,at1_add,int64,as named,required,synthetic or calculated from synthetic
+optimisation_inputs.csv,tier2_add,int64,as named,required,synthetic or calculated from synthetic
+optimisation_inputs.csv,credit_rwa_reduction,int64,as named,required,synthetic or calculated from synthetic
+optimisation_inputs.csv,oneoff_cost,int64,as named,required,synthetic or calculated from synthetic
+projection_assumptions.csv,case,object,as named,required,synthetic or calculated from synthetic
+projection_assumptions.csv,asset_growth,float64,decimal,required,synthetic or calculated from synthetic
+projection_assumptions.csv,loan_growth,float64,decimal,required,synthetic or calculated from synthetic
+projection_assumptions.csv,credit_rwa_growth,float64,decimal,required,synthetic or calculated from synthetic
+projection_assumptions.csv,other_rwa_growth,float64,decimal,required,synthetic or calculated from synthetic
+projection_assumptions.csv,preimpairment_profit_y1,int64,as named,required,synthetic or calculated from synthetic
+projection_assumptions.csv,impairment_rate_on_loans,float64,as named,required,synthetic or calculated from synthetic
+projection_assumptions.csv,payout,float64,as named,required,synthetic or calculated from synthetic
+projection_assumptions.csv,annual_common_issue,int64,as named,required,synthetic or calculated from synthetic
+projection_assumptions.csv,annual_at1_issue,int64,as named,required,synthetic or calculated from synthetic
+projection_assumptions.csv,annual_t2_redeem,int64,as named,required,synthetic or calculated from synthetic
+risk_weight_mapping.csv,risk_class,object,as named,required,synthetic or calculated from synthetic
+risk_weight_mapping.csv,risk_weight,float64,decimal,required,synthetic or calculated from synthetic
+risk_weight_mapping.csv,basis,object,as named,required,synthetic or calculated from synthetic
+simulation_breaches.csv,threshold,object,as named,required,synthetic or calculated from synthetic
+simulation_breaches.csv,breach_probability,float64,decimal,required,synthetic or calculated from synthetic
+simulation_breaches.csv,binomial_se,float64,as named,required,synthetic or calculated from synthetic
+simulation_breaches.csv,unconditional_shortfall,float64,as named,required,synthetic or calculated from synthetic
+simulation_breaches.csv,conditional_shortfall,float64,as named,required,synthetic or calculated from synthetic
+simulation_correlation.csv,factor,object,as named,required,synthetic or calculated from synthetic
+simulation_correlation.csv,Credit adversity,float64,as named,required,synthetic or calculated from synthetic
+simulation_correlation.csv,Market loss,float64,as named,required,synthetic or calculated from synthetic
+simulation_correlation.csv,Operational severity,float64,decimal,required,synthetic or calculated from synthetic
+simulation_correlation.csv,Earnings,float64,as named,required,synthetic or calculated from synthetic
+simulation_correlation.csv,Migration,float64,decimal,required,synthetic or calculated from synthetic
+simulation_summary.csv,metric,object,as named,required,synthetic or calculated from synthetic
+simulation_summary.csv,mean,float64,as named,required,synthetic or calculated from synthetic
+simulation_summary.csv,sd,float64,as named,required,synthetic or calculated from synthetic
+simulation_summary.csv,p01,float64,as named,required,synthetic or calculated from synthetic
+simulation_summary.csv,p05,float64,as named,required,synthetic or calculated from synthetic
+simulation_summary.csv,p50,float64,as named,required,synthetic or calculated from synthetic
+simulation_summary.csv,p95,float64,as named,required,synthetic or calculated from synthetic
+simulation_summary.csv,p99,float64,as named,required,synthetic or calculated from synthetic
+stress_credit_detail.csv,scenario,object,as named,required,synthetic or calculated from synthetic
+stress_credit_detail.csv,exposure_id,object,as named,required,synthetic or calculated from synthetic
+stress_credit_detail.csv,stressed_el,float64,as named,required,synthetic or calculated from synthetic
+stress_credit_detail.csv,incremental_el,float64,as named,required,synthetic or calculated from synthetic
+stress_scenarios.csv,scenario,object,as named,required,synthetic or calculated from synthetic
+stress_scenarios.csv,corporate_pd_mult,float64,decimal,required,synthetic or calculated from synthetic
+stress_scenarios.csv,retail_pd_mult,float64,decimal,required,synthetic or calculated from synthetic
+stress_scenarios.csv,sme_pd_mult,float64,decimal,required,synthetic or calculated from synthetic
+stress_scenarios.csv,lgd_mult,float64,decimal,required,synthetic or calculated from synthetic
+stress_scenarios.csv,rate_bp,int64,as named,required,synthetic or calculated from synthetic
+stress_scenarios.csv,other_market_loss,int64,as named,required,synthetic or calculated from synthetic
+stress_scenarios.csv,op_loss,int64,INR million,required,synthetic or calculated from synthetic
+stress_scenarios.csv,profit_reduction,int64,as named,required,synthetic or calculated from synthetic
+stress_scenarios.csv,dividends,int64,as named,required,synthetic or calculated from synthetic
+stress_scenarios.csv,t2_redemption,int64,as named,required,synthetic or calculated from synthetic
+stress_scenarios.csv,credit_rwa_inflation,float64,as named,required,synthetic or calculated from synthetic
+stress_scenarios.csv,market_rwa_inflation,float64,as named,required,synthetic or calculated from synthetic
+stress_scenarios.csv,securitisation_loss,int64,as named,required,synthetic or calculated from synthetic
+validation_cases.csv,test_id,object,as named,required,synthetic or calculated from synthetic
+validation_cases.csv,group,object,as named,required,synthetic or calculated from synthetic
+validation_cases.csv,inputs_json,object,as named,required,synthetic or calculated from synthetic
+validation_cases.csv,formula,object,as named,required,synthetic or calculated from synthetic
+validation_cases.csv,expected,float64,as named,blank = unavailable/not applicable; never impute 0,synthetic or calculated from synthetic
+validation_cases.csv,absolute_tolerance,float64,as named,required,synthetic or calculated from synthetic
+validation_cases.csv,expected_error,object,as named,blank = unavailable/not applicable; never impute 0,synthetic or calculated from synthetic
+validation_cases.csv,application_actual,float64,as named,blank = unavailable/not applicable; never impute 0,synthetic or calculated from synthetic
+validation_cases.csv,application_status,float64,as named,blank = unavailable/not applicable; never impute 0,synthetic or calculated from synthetic

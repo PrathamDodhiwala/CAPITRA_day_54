@@ -1,0 +1,12 @@
+risk_class,risk_weight,basis
+Cash,0,stylised research mapping; not RBI eligibility
+Sovereign,0,stylised research mapping; not RBI eligibility
+Bank,0.2,stylised research mapping; not RBI eligibility
+Corporate,1,stylised research mapping; not RBI eligibility
+Retail,0.75,stylised research mapping; not RBI eligibility
+Mortgage,0.5,stylised research mapping; not RBI eligibility
+SME,0.85,stylised research mapping; not RBI eligibility
+CRE,1.5,stylised research mapping; not RBI eligibility
+Defaulted,1.5,stylised research mapping; not RBI eligibility
+Derivative CCR,1,stylised research mapping; not RBI eligibility
+Securitisation,1.5,stylised research mapping; not RBI eligibility

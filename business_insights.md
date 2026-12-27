@@ -1,0 +1,8 @@
+# CAPITRA financial findings
+- Opening CET1 870.00m and total capital 1120.00m differ from 900m accounting equity. Total RWA 6369.54m; credit 5461.62m (85.7%), market 133.42m and operational 774.49m. 
+- Base CET1 13.66%, T1 15.23%, total 17.58%, leverage proxy 9.40%; binding buffered headroom 360.44m. This is model headroom, not regulatory compliance.
+- Combined adverse: CET1 264.43m, total 414.43m, RWA 8347.82m, CET1 ratio 3.17%, total ratio 4.96%. Fixed-denominator common capital restoration 545.56m. Credit loss 307.82m; rising risk weights exacerbate capital loss.
+- Annual base projection is intentionally challenging: pre-impairment earnings below impairment in early years. Year 5 base total ratio 8.55%. Explicit adverse losses can make accounting equity/CET1 negative, signalling model insolvency, not a sustainable operating state. Optimistic case retains more earnings.
+- Monte Carlo: 30,000 seeded paths; hypothetical any-threshold breach probability 1.19%; unconditional average fixed-denominator restoration 1.31m. These are model-generated conditional outcomes, not empirical forecasts. 
+- BI 516.33m, BIC 61.96m; sensitivity ILM 1.250 versus applied 1. Market 10-day ES97.5 7.12m. Operational framework and market proxy omit legal calibration.
+- Capital optimisation compares assumptions: issuing common equity raises numerator; portfolio mix/CRM reduces denominator but transfers or changes risks and has costs. No recommendation or guarantee. Credit concentration, provisioning, funding interactions, leverage, capital instrument terms, RWA migration and sample calibration limit applicability.

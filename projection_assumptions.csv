@@ -1,0 +1,4 @@
+case,asset_growth,loan_growth,credit_rwa_growth,other_rwa_growth,preimpairment_profit_y1,impairment_rate_on_loans,payout,annual_common_issue,annual_at1_issue,annual_t2_redeem
+Base,0.07,0.08,0.08,0.08,200,0.04,0.35,0,0,0
+Optimistic,0.1,0.12,0.1,0.11,230,0.025,0.4,0,0,0
+Adverse,0.025,0.015,0.1,0.02,130,0.1,0.1,50,0,30

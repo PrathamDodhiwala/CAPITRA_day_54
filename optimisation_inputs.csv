@@ -1,0 +1,11 @@
+action,cet1_add,at1_add,tier2_add,credit_rwa_reduction,oneoff_cost
+Retain earnings,50,0,0,0,0
+Restrict dividends,30,0,0,0,0
+Common issuance,150,0,0,0,5
+AT1 issuance,0,100,0,0,3
+Portfolio rebalance,0,0,0,350,12
+RWA reduction,0,0,0,500,18
+Collateral enhancement,0,0,0,160,4
+Guarantee / CRM,0,0,0,200,6
+Securitisation,0,0,0,300,20
+Lending mix change,0,0,0,250,10
